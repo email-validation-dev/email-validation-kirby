@@ -1,0 +1,20 @@
+{
+  "name": "email-validation/kirby-email-validation-org",
+  "description": "Checks the email address of your Kirby forms with email-validation.org before they are accepted.",
+  "version": "1.0.0",
+  "type": "kirby-plugin",
+  "license": "MIT",
+  "homepage": "https://email-validation.org/docs/guides/kirby/",
+  "require": {
+    "php": "~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0",
+    "ext-curl": "*",
+    "ext-json": "*",
+    "getkirby/composer-installer": "^1.2"
+  },
+  "extra": {
+    "installer-name": "email-validation-org",
+    "kirby": {
+      "compatible": "^5.0 || ^6.0"
+    }
+  }
+}
